@@ -1,0 +1,135 @@
+ENDPOINTS — SIMULADOR DE FACTURA ELECTRÓNICA API
+========================================================
+
+BASE URL:
+http://localhost/simulador-factura-api
+
+VERSION:
+v1
+
+========================================================
+1. CLIENTES
+========================================================
+
+GET    /api/v1/clientes
+Consultar la lista de clientes.
+
+GET    /api/v1/clientes/{id}
+Consultar un cliente específico.
+
+POST   /api/v1/clientes
+Registrar un nuevo cliente.
+
+PUT    /api/v1/clientes/{id}
+Actualizar los datos de un cliente.
+
+DELETE /api/v1/clientes/{id}
+Eliminar un cliente.
+
+
+========================================================
+2. PRODUCTOS
+========================================================
+
+GET    /api/v1/productos
+Consultar el catálogo de productos.
+
+GET    /api/v1/productos/{id}
+Consultar un producto específico.
+
+POST   /api/v1/productos
+Registrar un nuevo producto.
+
+PUT    /api/v1/productos/{id}
+Actualizar los datos de un producto.
+
+DELETE /api/v1/productos/{id}
+Eliminar un producto.
+
+
+========================================================
+3. RESOLUCIONES
+========================================================
+
+GET    /api/v1/resoluciones
+Consultar las resoluciones disponibles.
+
+GET    /api/v1/resoluciones/{id}
+Consultar una resolución específica.
+
+POST   /api/v1/resoluciones
+Registrar una nueva resolución.
+
+PUT    /api/v1/resoluciones/{id}
+Actualizar una resolución.
+
+DELETE /api/v1/resoluciones/{id}
+Eliminar una resolución.
+
+
+========================================================
+4. FACTURAS
+========================================================
+
+GET    /api/v1/facturas
+Consultar el histórico de facturas.
+
+GET    /api/v1/facturas/{id}
+Consultar una factura específica.
+
+GET    /api/v1/facturas?page=1&limit=10
+Consultar el histórico de facturas utilizando paginación.
+
+POST   /api/v1/facturas
+Crear una nueva factura.
+
+PUT    /api/v1/facturas/{id}
+Actualizar una factura.
+
+DELETE /api/v1/facturas/{id}
+Eliminar una factura.
+
+
+========================================================
+CÓDIGOS HTTP UTILIZADOS
+========================================================
+
+200 OK
+Operación realizada correctamente.
+
+201 Created
+Recurso creado correctamente.
+
+400 Bad Request
+Datos enviados incorrectos, incompletos o inválidos.
+
+422 Unprocessable Entity
+La solicitud es válida, pero no puede procesarse por una
+regla de negocio, como una resolución DIAN agotada.
+
+
+========================================================
+RECURSOS PRINCIPALES
+========================================================
+
+/api/v1/clientes
+/api/v1/productos
+/api/v1/resoluciones
+/api/v1/facturas
+
+
+========================================================
+ESCENARIOS PRINCIPALES DE FACTURACIÓN
+========================================================
+
+1. Creación exitosa de factura
+   POST /api/v1/facturas
+   HTTP 201 Created
+
+2. Datos inválidos
+   POST /api/v1/facturas
+   HTTP 400 Bad Request
+
+3. Resolución DIAN agotada
+   POST /api/v1/facturas
+   HTTP 422 Unprocessable Entity

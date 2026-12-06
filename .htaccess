@@ -1,0 +1,13 @@
+RewriteEngine On
+
+Options -Indexes
+
+# Endpoint con ID
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^api/v1/([a-zA-Z]+)/([0-9]+)$ api/v1/$1.php?id=$2 [QSA,L]
+
+# Endpoint sin ID
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^api/v1/([a-zA-Z]+)$ api/v1/$1.php [QSA,L]

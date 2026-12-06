@@ -1,0 +1,13 @@
+{
+    "numero": "SETP992024392",
+    "fecha": "2026-11-11",
+    "emisor_nit": "900123456",
+    "emisor_nombre": "Comercializadora Andina S.A.S.",
+    "receptor": "Juan Perez",
+    "subtotal": 100000,
+    "iva": 19000,
+    "total": 119000,
+    "codigo_seguridad": "2dbd324935fade2cf4cd9ba2d084d17fc99399aa35cc3664be1b76a9dd86c979",
+    "fecha_registro": "2026-11-21 14:32:37",
+    "estado": "APROBADA"
+}

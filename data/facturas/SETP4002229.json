@@ -1,0 +1,13 @@
+{
+    "numero": "SETP4002229",
+    "fecha": "2026-11-11",
+    "emisor_nit": "900123456",
+    "emisor_nombre": "Comercializadora Andina S.A.S.",
+    "receptor": "Carlos Gomez",
+    "subtotal": 200000,
+    "iva": 38000,
+    "total": 238000,
+    "codigo_seguridad": "e14d7f976c1d909f9f7a06a97ef96053bbc56e032735ea7822ceeede2ccda0f7",
+    "fecha_registro": "2026-11-26 04:40:49",
+    "estado": "APROBADA"
+}

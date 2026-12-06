@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:fac="http://uts.edu.co/facturacion">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <fac:EnviarFacturaRequest>
+            <fac:nitEmisor>900123456</fac:nitEmisor>
+            <fac:facturaXml><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<Factura>
+    <Numero>SETP990000001</Numero>
+    <Fecha>2026-11-11</Fecha>
+    <Emisor><NIT>900123456</NIT><RazonSocial>Comercializadora Andina S.A.S.</RazonSocial></Emisor>
+    <Receptor><Identificacion>1098765432</Identificacion><Nombre>Juan Perez</Nombre></Receptor>
+    <Totales><Subtotal>100000.00</Subtotal><IVA>19000.00</IVA><Total>119000.00</Total></Totales>
+</Factura>]]></fac:facturaXml>
+        </fac:EnviarFacturaRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
